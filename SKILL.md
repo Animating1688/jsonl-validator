@@ -2,7 +2,7 @@
 name: jsonl-validator
 description: "离线校验 JSON Lines（JSONL/NDJSON）文件：逐行检查 JSON 是否合法、对象键是否重复、顶层类型是否一致、必填键是否缺失。当用户说「JSONL 报错」「NDJSON 校验」「逐行 JSON 检查」「日志/数据集 JSONL 格式不对」时使用。Offline validation of JSON Lines files: invalid JSON, duplicate object keys, mixed top-level types, and required keys."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 license: Apache-2.0
 ---
 
